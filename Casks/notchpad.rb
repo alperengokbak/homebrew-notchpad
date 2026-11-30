@@ -1,6 +1,6 @@
 cask "notchpad" do
-  version "1.8.0"
-  sha256 "d9536aba5c6483decfd756c3ca15c44a9a5a297886153f56ce548181310de4d9"
+  version "1.8.1"
+  sha256 "fdb28d9ea1aec9d8fce58b4c810ec7c1b8e6b6ac1d3a1f801855575a761f4bff"
 
   url "https://github.com/alperengokbak/notchpad/releases/download/v#{version}/Notchpad-#{version}.zip"
   name "Notchpad"
